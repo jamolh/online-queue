@@ -1,0 +1,29 @@
+app:
+  env: "development"
+  port: 8080
+  log_level: "info"
+
+telegram:
+  bot_token: ""
+  timeout: 60
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: ""
+  dbname: "online_queue"
+  sslmode: "disable"
+  max_idle_conns: 10
+  max_open_conns: 100
+  conn_max_lifetime: 3600
+
+rating:
+  points_per_order: 10
+  bonus_fast_5min: 5
+  bonus_fast_10min: 3
+  bonus_50_orders_day: 50
+  bonus_200_orders_week: 100
+  penalty_slow_30min: -10
+  penalty_3_cancelled_day: -20
+
